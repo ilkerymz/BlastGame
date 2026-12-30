@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c74dd4d1b7da0478d813fcc6feaeec, type: 3}
+  m_Name: Tnt
+  m_EditorClassIdentifier: Blast.Game::Blast.Game.BurstSettings
+  sprites:
+  - {fileID: 21300000, guid: d8296d5233bdfaa489de99c0c31f2f3f, type: 3}
+  - {fileID: 21300000, guid: 90d9851daf62e8f49bdb5cd4e22eb930, type: 3}
+  material: {fileID: 0}
+  color: {r: 1, g: 0.81960785, b: 0.34901962, a: 1}
+  count: 26
+  spawnRadius: 0.8
+  speed: {x: 1, y: 7}
+  upwardSpeed: 0
+  gravity: 0
+  lifetime: {x: 0.25, y: 0.5}
+  startSize: {x: 0.8, y: 1.7}
+  endSize: 0.5
+  maxSpin: 360
+  sortingOrder: 165
